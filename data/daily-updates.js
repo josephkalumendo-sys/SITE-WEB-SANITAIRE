@@ -1,5 +1,5 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-11-28T04:56:44.8658107+00:00",
+  "updatedAt": "2026-11-29T05:02:12.9546294+00:00",
   "items": [
     {
       "title": "WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)",
