@@ -1,6 +1,75 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-11-29T05:02:12.9546294+00:00",
+  "updatedAt": "2026-11-30T15:06:22.3392581+00:00",
   "items": [
+    {
+      "title": "Ebola deaths in DR Congo top 6,000: health authorities",
+      "titleFr": null,
+      "url": "https://www.newindianexpress.com/world/2026/Nov/30/ebola-deaths-in-dr-congo-top-6000-health-authorities-2",
+      "publishedAt": "2026-11-30T02:57:20.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The New Indian Express",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Kinshasa"
+      ]
+    },
+    {
+      "title": "UNICEF Democratic Republic of the Congo Ebola Situation Report No. 5 - 31 October 2026",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-ebola-situation-report-no-5-31-october-2026",
+      "publishedAt": "2026-11-30T02:00:42.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Ebola kills over 6,000 in DR Congo’s worst-ever outbreak",
+      "titleFr": null,
+      "url": "https://www.malaymail.com/news/world/2026/11/30/ebola-kills-over-6000-in-dr-congos-worst-ever-outbreak/245275",
+      "publishedAt": "2026-11-30T01:06:00.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Malay Mail",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Kinshasa"
+      ]
+    },
+    {
+      "title": "Public health emergency of international concern (PHEIC) Epidemic of Ebola Bundibugyo virus disease in the Democratic Republic of the Congo: temporary recommendations, November 2026",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/public-health-emergency-international-concern-pheic-epidemic-ebola-bundibugyo-virus-disease-democratic-republic-congo-temporary-recommendations-november-2026",
+      "publishedAt": "2026-11-30T00:45:29.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+      "titleFr": null,
+      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+      "publishedAt": "2026-11-29T15:13:09.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Al Jazeera",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)",
       "titleFr": null,
@@ -440,38 +509,6 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "DR Congo: 6 months into DRC’s Ebola outbreak, women and girls face increasing maternal deaths and violence | International Rescue Committee",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/6-months-drcs-ebola-outbreak-women-and-girls-face-increasing-maternal-deaths-and-violence-international-rescue-committee",
-      "publishedAt": "2026-11-13T08:33:07.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu"
-      ]
-    },
-    {
-      "title": "DR Congo: MSF DRC Ebola: Persistent gaps between resources and action remain six months on",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/msf-drc-ebola-persistent-gaps-between-resources-and-action-remain-six-months",
-      "publishedAt": "2026-11-12T14:06:12.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu"
-      ]
-    },
-    {
       "title": "BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Kenya | Nigeria - Weekly External Situation Report 26, Data as of 7 November 2026",
       "titleFr": "Épidémie de maladie à virus Bundibugyo : rapport de situation hebdomadaire externe n° 25 pour la RDC, le Kenya et le Nigéria, données au 7 novembre 2026",
       "url": "https://www.afro.who.int/countries/kenya/publication/bundibugyo-virus-disease-outbreak-democratic-republic-congo-kenya-nigeria-weekly-external-situation",
@@ -504,7 +541,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "GNews",
       "state": "updated",
-      "message": "9 publications récentes trouvées."
+      "message": "10 publications récentes trouvées."
     },
     {
       "name": "NewsData.io",
