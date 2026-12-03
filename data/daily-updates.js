@@ -1,6 +1,22 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-01T22:25:08.7690522+00:00",
+  "updatedAt": "2026-12-03T03:36:56.0059520+00:00",
   "items": [
+    {
+      "title": "DR Congo: When Neglect Turns Deadly: How Years of Underinvestment Left the DRC Vulnerable to its Worst Ebola Outbreak",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/when-neglect-turns-deadly-how-years-underinvestment-left-drc-vulnerable-its-worst-ebola-outbreak",
+      "publishedAt": "2026-12-01T22:33:05.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Sud-Kivu"
+      ]
+    },
     {
       "title": "DR Congo: West and Central Africa: Latest Events at a glance (23–30 November 2026)",
       "titleFr": null,
@@ -15,6 +31,19 @@ window.RDC_DAILY_UPDATES = {
       "provinces": [
         "Ituri"
       ]
+    },
+    {
+      "title": "Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak",
+      "titleFr": null,
+      "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
+      "publishedAt": "2026-12-01T12:53:01.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Euronews",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
     },
     {
       "title": "Democratic Republic of the Congo: South Kivu clashes threaten civilians and block care for casualties",
@@ -137,19 +166,6 @@ window.RDC_DAILY_UPDATES = {
       "category": "media",
       "language": "en",
       "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Ebola death toll crosses 6,000 in Congo as rebel violence disrupts response",
-      "titleFr": null,
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/ebola-death-toll-crosses-6000-in-congo-as-rebel-violence-disrupts-response/articleshow/136288869.cms",
-      "publishedAt": "2026-11-30T08:59:00.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Times of India",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": false,
       "epidemicRelated": true,
       "provinces": []
     },
@@ -446,19 +462,6 @@ window.RDC_DAILY_UPDATES = {
       "source": "OMS Afrique",
       "publisher": "OMS Afrique",
       "category": "official",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "World: Statement of the Forty-sixth Meeting of the Polio IHR Emergency Committee (13 November 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/world/statement-forty-sixth-meeting-polio-ihr-emergency-committee-13-november-2026",
-      "publishedAt": "2026-11-16T05:52:19.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
       "language": "en",
       "rdcRelated": false,
       "epidemicRelated": true,
