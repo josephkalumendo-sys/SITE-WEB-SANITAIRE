@@ -1,5 +1,5 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-03T03:36:56.0059520+00:00",
+  "updatedAt": "2026-12-04T05:04:23.0412026+00:00",
   "items": [
     {
       "title": "DR Congo: When Neglect Turns Deadly: How Years of Underinvestment Left the DRC Vulnerable to its Worst Ebola Outbreak",
@@ -46,9 +46,9 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "Democratic Republic of the Congo: South Kivu clashes threaten civilians and block care for casualties",
+      "title": "Democratic Republic of the Congo: South Kivu clashes threaten civilians and block care for casualties [EN/PT]",
       "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-south-kivu-clashes-threaten-civilians-and-block-care-casualties",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-south-kivu-clashes-threaten-civilians-and-block-care-casualties-enpt",
       "publishedAt": "2026-12-01T09:54:36.0000000+00:00",
       "source": "ReliefWeb",
       "publisher": "ReliefWeb",
