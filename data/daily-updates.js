@@ -1,6 +1,44 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-04T05:04:23.0412026+00:00",
+  "updatedAt": "2026-12-05T13:09:29.9304920+00:00",
   "items": [
+    {
+      "title": "One year on, dwindling humanitarian support threatens gains for refugee children in Burundi amid renewed population movements – UNICEF",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/burundi/one-year-dwindling-humanitarian-support-threatens-gains-refugee-children-burundi-amid-renewed-population-movements-unicef",
+      "publishedAt": "2026-12-04T01:21:34.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Sud-Kivu"
+      ]
+    },
+    {
+      "title": "Reuniting families in the Democratic Republic of the Congo",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/reuniting-families-democratic-republic-congo",
+      "publishedAt": "2026-12-03T14:12:46.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Haut-Katanga",
+        "Haut-Lomami",
+        "Ituri",
+        "Kasaï",
+        "Kasaï-Oriental",
+        "Kinshasa",
+        "Nord-Kivu",
+        "Sud-Kivu",
+        "Tanganyika"
+      ]
+    },
     {
       "title": "DR Congo: When Neglect Turns Deadly: How Years of Underinvestment Left the DRC Vulnerable to its Worst Ebola Outbreak",
       "titleFr": null,
@@ -416,42 +454,6 @@ window.RDC_DAILY_UPDATES = {
         "Nord-Kivu",
         "Nord-Ubangi",
         "Tshopo"
-      ]
-    },
-    {
-      "title": "South Sudan Ebola virus disease preparedness: Costed interim readiness proposal",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/south-sudan/south-sudan-ebola-virus-disease-preparedness-costed-interim-readiness-proposal",
-      "publishedAt": "2026-11-17T15:38:49.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Haut-Uele"
-      ]
-    },
-    {
-      "title": "DR Congo: Activités d’éradication de la poliomyélite en République démocratique du Congo (IEP)– S45 - 2026, Mise à jour au 12 novembre 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/activites-deradication-de-la-poliomyelite-en-republique-democratique-du-congo-iep-s45-2026-mise-jour-au-12-novembre-2026",
-      "publishedAt": "2026-11-17T01:17:31.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Kasaï-Central",
-        "Kwilu",
-        "Lomami",
-        "Maniema",
-        "Nord-Kivu",
-        "Sud-Kivu",
-        "Sud-Ubangi"
       ]
     },
     {
