@@ -1,5 +1,5 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-05T13:09:29.9304920+00:00",
+  "updatedAt": "2026-12-06T13:07:38.7271014+00:00",
   "items": [
     {
       "title": "One year on, dwindling humanitarian support threatens gains for refugee children in Burundi amid renewed population movements – UNICEF",
