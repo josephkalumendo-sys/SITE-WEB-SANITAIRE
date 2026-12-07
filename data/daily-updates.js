@@ -1,6 +1,159 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-06T13:07:38.7271014+00:00",
+  "updatedAt": "2026-12-07T14:57:18.9004133+00:00",
   "items": [
+    {
+      "title": "Mobility in and around the health zones affected by the 2026 Bundibugyo Ebola outbreak in the Democratic Republic of the Congo — Cohort time shares per origin and destination health zone, based on privacy-secure",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/mobility-and-around-health-zones-affected-2026-bundibugyo-ebola-outbreak-democratic-republic-congo-cohort-time-shares-origin-and-destination-health-zone-based-privacy-secure",
+      "publishedAt": "2026-12-07T10:53:32.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Bas-Uele",
+        "Équateur",
+        "Haut-Uele",
+        "Ituri",
+        "Kinshasa",
+        "Mongala",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Sud-Kivu",
+        "Sud-Ubangi",
+        "Tshopo"
+      ]
+    },
+    {
+      "title": "World: Global Humanitarian Overview 2027 (7 December 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/world/global-humanitarian-overview-2027-7-december-2026",
+      "publishedAt": "2026-12-07T07:05:26.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "'Low risk': tests after man's return from Ebola hotbed",
+      "titleFr": null,
+      "url": "https://www.canberratimes.com.au/story/9404109/low-risk-tests-after-mans-return-from-ebola-hotbed/",
+      "publishedAt": "2026-12-07T01:09:20.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The Canberra Times",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Deadly fighting derails Ebola response in DR Congo",
+      "titleFr": null,
+      "url": "https://www.manilatimes.net/2026/12/07/world/un-news/deadly-fighting-derails-ebola-response-in-dr-congo/2484534",
+      "publishedAt": "2026-12-06T23:21:00.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The Manila Times",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "NSW resident isolating as possible first Ebola case in Australia",
+      "titleFr": null,
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+      "publishedAt": "2026-12-06T20:59:33.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The Guardian",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "titleFr": null,
+      "url": "https://www.nation.com.pk/07-Dec-2026/violence-dr-congo-worsening-ebola-outbreak-warns-chief",
+      "publishedAt": "2026-12-06T20:21:00.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The Nation",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Person tested for Ebola isolating on NSW Mid North Coast after returning from DR Congo",
+      "titleFr": null,
+      "url": "https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576",
+      "publishedAt": "2026-12-06T19:48:35.0000000+00:00",
+      "source": "GNews",
+      "publisher": "ABC (Australian Broadcasting Corporation)",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
+      "titleFr": null,
+      "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
+      "publishedAt": "2026-12-06T16:20:22.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Euronews",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Haut-Uele",
+        "Ituri",
+        "Nord-Kivu"
+      ]
+    },
+    {
+      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (4 December 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-4-december-2026",
+      "publishedAt": "2026-12-04T21:33:09.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Sud-Kivu",
+        "Sud-Ubangi",
+        "Tshopo"
+      ]
+    },
+    {
+      "title": "DR Congo: Multi-country Bundibugyo Ebola virus Disease response Situation Report No. 29 | 23–29 November 2026",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-response-situation-report-no-29-23-29-november-2026",
+      "publishedAt": "2026-12-04T16:33:07.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "One year on, dwindling humanitarian support threatens gains for refugee children in Burundi amid renewed population movements – UNICEF",
       "titleFr": null,
@@ -143,45 +296,6 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "DR Congo begins Ebola vaccine trial amid its deadliest outbreak on record",
-      "titleFr": null,
-      "url": "https://www.malaymail.com/news/world/2026/12/01/dr-congo-begins-ebola-vaccine-trial-amid-its-deadliest-outbreak-on-record/245453",
-      "publishedAt": "2026-12-01T01:44:00.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Malay Mail",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Ebola deaths in DR Congo top 6,000: health authorities",
-      "titleFr": null,
-      "url": "https://www.africanews.com/2026/11/30/ebola-deaths-in-dr-congo-top-6000-health-authorities/",
-      "publishedAt": "2026-11-30T12:22:19.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Africanews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Ebola Deaths in Congo’s Runaway Outbreak Soar to 6,000+",
-      "titleFr": null,
-      "url": "https://www.breitbart.com/europe/2026/11/30/ebola-deaths-in-congos-runaway-outbreak-soar-to-6000-as-health-workers-attacked/",
-      "publishedAt": "2026-11-30T12:07:54.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Breitbart News Network",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "DR Congo: Multi-Country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 28 (16 - 22 November 2026)",
       "titleFr": null,
       "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-28-16-22-november-2026",
@@ -189,19 +303,6 @@ window.RDC_DAILY_UPDATES = {
       "source": "ReliefWeb",
       "publisher": "ReliefWeb",
       "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Ebola outbreak kills more than 6,000 in DR Congo as violence slows response",
-      "titleFr": null,
-      "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response",
-      "publishedAt": "2026-11-30T10:16:24.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Euronews",
-      "category": "media",
       "language": "en",
       "rdcRelated": true,
       "epidemicRelated": true,
@@ -364,77 +465,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": [
         "Ituri",
         "Kinshasa",
-        "Nord-Kivu"
-      ]
-    },
-    {
-      "title": "Rwanda Population Movement 2025 - DREF Final Report MDRRW024",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/rwanda/rwanda-population-movement-2025-dref-final-report-mdrrw024",
-      "publishedAt": "2026-11-23T14:20:16.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Sud-Kivu"
-      ]
-    },
-    {
-      "title": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria (20 November 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/disease-outbreak-news-ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-kenya-and-nigeria-20-november-2026",
-      "publishedAt": "2026-11-21T08:03:05.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Bas-Uele",
-        "Ituri",
-        "Nord-Kivu",
-        "Nord-Ubangi",
-        "Sud-Kivu",
-        "Sud-Ubangi",
-        "Tshopo"
-      ]
-    },
-    {
-      "title": "Central African Republic BVD Readiness - DREF Operational Update (MDRCF034), 18 November 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-bvd-readiness-dref-operational-update-mdrcf034-18-november-2026",
-      "publishedAt": "2026-11-19T00:31:09.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu",
-        "Nord-Ubangi",
-        "Sud-Kivu",
-        "Sud-Ubangi"
-      ]
-    },
-    {
-      "title": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 27, Data as of 15 November 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-27-data-15-november-2026",
-      "publishedAt": "2026-11-18T18:33:06.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
         "Nord-Kivu"
       ]
     },
