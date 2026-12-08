@@ -1,6 +1,118 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-07T14:57:18.9004133+00:00",
+  "updatedAt": "2026-12-08T15:20:14.2839513+00:00",
   "items": [
+    {
+      "title": "World: Gavi-GPEI Boards Move Integrated Planning, Integrated Delivery",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/world/gavi-gpei-boards-move-integrated-planning-integrated-delivery",
+      "publishedAt": "2026-12-08T10:33:05.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "World: Gavi Alliance and Global Polio Eradication Initiative Boards move from integrated planning to integrated delivery at Third Joint Session | GPEI",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/world/gavi-alliance-and-global-polio-eradication-initiative-boards-move-integrated-planning-integrated-delivery-third-joint-session-gpei",
+      "publishedAt": "2026-12-08T09:03:05.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 29, Data as of 29 November 2026",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-29-data-29-november-2026",
+      "publishedAt": "2026-12-07T16:33:08.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Tshopo"
+      ]
+    },
+    {
+      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+      "titleFr": null,
+      "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection",
+      "publishedAt": "2026-12-07T16:22:49.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Al Jazeera",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026",
+      "titleFr": null,
+      "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november",
+      "publishedAt": "2026-12-07T15:40:54.0000000+00:00",
+      "source": "OMS Afrique",
+      "publisher": "OMS Afrique",
+      "category": "official",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Tshopo"
+      ]
+    },
+    {
+      "title": "DR Congo's Pygmy communities see ancestral forest traditions transformed by war and Ebola",
+      "titleFr": null,
+      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-ancestral-forest-traditions-transformed-by-war-and-ebola/",
+      "publishedAt": "2026-12-07T12:38:14.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Africanews",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Nigeria declares Ebola-free status as deadly outbreak continues to ravage DR Congo",
+      "titleFr": null,
+      "url": "https://www.africanews.com/2026/12/07/nigeria-declares-ebola-free-status-as-deadly-outbreak-continues-to-ravage-dr-congo/",
+      "publishedAt": "2026-12-07T12:31:25.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Africanews",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Ebola Outbreak Eases in Parts of DR Congo, but Insecurity Threatens Containment",
+      "titleFr": null,
+      "url": "https://www.lokmattimes.com/international/ebola-outbreak-eases-in-parts-of-dr-congo-but-insecurity-threatens-containment-a001-w02-1/",
+      "publishedAt": "2026-12-07T11:52:32.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Lokmat Times",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "Mobility in and around the health zones affected by the 2026 Bundibugyo Ebola outbreak in the Democratic Republic of the Congo — Cohort time shares per origin and destination health zone, based on privacy-secure",
       "titleFr": null,
@@ -25,6 +137,19 @@ window.RDC_DAILY_UPDATES = {
         "Sud-Ubangi",
         "Tshopo"
       ]
+    },
+    {
+      "title": "Native Pygmy hunters dodge rebels, Ebola in Congo jungle",
+      "titleFr": null,
+      "url": "https://www.bangkokpost.com/world/3367981/native-pygmy-hunters-dodge-rebels-ebola-in-congo-jungle",
+      "publishedAt": "2026-12-07T07:45:00.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Bangkok Post",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
     },
     {
       "title": "World: Global Humanitarian Overview 2027 (7 December 2026)",
@@ -66,36 +191,10 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "NSW resident isolating as possible first Ebola case in Australia",
-      "titleFr": null,
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-      "publishedAt": "2026-12-06T20:59:33.0000000+00:00",
-      "source": "GNews",
-      "publisher": "The Guardian",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "titleFr": null,
-      "url": "https://www.nation.com.pk/07-Dec-2026/violence-dr-congo-worsening-ebola-outbreak-warns-chief",
-      "publishedAt": "2026-12-06T20:21:00.0000000+00:00",
-      "source": "GNews",
-      "publisher": "The Nation",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Person tested for Ebola isolating on NSW Mid North Coast after returning from DR Congo",
+      "title": "Mid North Coast resident to be tested for Ebola after returning from DR Congo",
       "titleFr": null,
       "url": "https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576",
-      "publishedAt": "2026-12-06T19:48:35.0000000+00:00",
+      "publishedAt": "2026-12-06T21:39:59.0000000+00:00",
       "source": "GNews",
       "publisher": "ABC (Australian Broadcasting Corporation)",
       "category": "media",
@@ -103,23 +202,6 @@ window.RDC_DAILY_UPDATES = {
       "rdcRelated": true,
       "epidemicRelated": true,
       "provinces": []
-    },
-    {
-      "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
-      "titleFr": null,
-      "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
-      "publishedAt": "2026-12-06T16:20:22.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Euronews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Haut-Uele",
-        "Ituri",
-        "Nord-Kivu"
-      ]
     },
     {
       "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (4 December 2026)",
@@ -224,19 +306,6 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak",
-      "titleFr": null,
-      "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
-      "publishedAt": "2026-12-01T12:53:01.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Euronews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "Democratic Republic of the Congo: South Kivu clashes threaten civilians and block care for casualties [EN/PT]",
       "titleFr": null,
       "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-south-kivu-clashes-threaten-civilians-and-block-care-casualties-enpt",
@@ -250,49 +319,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": [
         "Kinshasa",
         "Sud-Kivu"
-      ]
-    },
-    {
-      "title": "Volunteers in DRC receive candidate vaccine against Bundibugyo strain of Ebola",
-      "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/01/volunteers-in-drc-receive-candidate-vaccine-against-bundibugyo-strain-of-ebola/",
-      "publishedAt": "2026-12-01T06:47:45.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Africanews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri"
-      ]
-    },
-    {
-      "title": "Trial of vaccine against strain behind DR Congo's worst Ebola outbreak begins",
-      "titleFr": null,
-      "url": "https://www.manilatimes.net/2026/12/01/world/americas-emea/trial-of-vaccine-against-strain-behind-dr-congos-worst-ebola-outbreak-begins/2480694",
-      "publishedAt": "2026-12-01T06:03:00.0000000+00:00",
-      "source": "GNews",
-      "publisher": "The Manila Times",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "New Ebola Vaccine Trial Begins In Congo As Health Authorities Aim To Curb Deadly Outbreak",
-      "titleFr": null,
-      "url": "https://www.ndtv.com/health/new-ebola-vaccine-trial-begins-in-congo-as-health-authorities-aim-to-curb-deadly-outbreak-12399306",
-      "publishedAt": "2026-12-01T01:48:55.0000000+00:00",
-      "source": "GNews",
-      "publisher": "NDTV.com",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri"
       ]
     },
     {
@@ -406,87 +432,6 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "Burundi: Humanitarian Action for Children 2026 - Protecting children amid overlapping crises in the Great Lakes, Revision 1 (November 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/burundi/humanitarian-action-children-2026-protecting-children-amid-overlapping-crises-great-lakes-revision-1-november-2026",
-      "publishedAt": "2026-11-25T05:29:31.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "DR Congo: Gavi signs agreement with Serum Institute of India to secure rapid access to Bundibugyo vaccines",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/gavi-signs-agreement-serum-institute-india-secure-rapid-access-bundibugyo-vaccines",
-      "publishedAt": "2026-11-24T12:33:21.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "DR Congo: Direct Relief Delivers 53 Tons of Medical Aid to Combat Record DRC Ebola Outbreak",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/direct-relief-delivers-53-tons-medical-aid-combat-record-drc-ebola-outbreak",
-      "publishedAt": "2026-11-24T12:14:57.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Haut-Uele",
-        "Ituri",
-        "Kinshasa",
-        "Nord-Kivu",
-        "Sud-Kivu",
-        "Tshopo"
-      ]
-    },
-    {
-      "title": "DR Congo: Nearly 6 in 10 women and adolescent girls surveyed in Ebola-hit Ituri report increase in violence and abuse [EN/AR]",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/nearly-6-10-women-and-adolescent-girls-surveyed-ebola-hit-ituri-report-increase-violence-and-abuse-enar",
-      "publishedAt": "2026-11-24T10:03:06.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Kinshasa",
-        "Nord-Kivu"
-      ]
-    },
-    {
-      "title": "EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the Congo | Uganda Weekly External Situation Report 27, Data as of 15 November 2026",
-      "titleFr": null,
-      "url": "https://www.afro.who.int/countries/kenya/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation",
-      "publishedAt": "2026-11-18T17:31:05.0000000+00:00",
-      "source": "OMS Afrique",
-      "publisher": "OMS Afrique",
-      "category": "official",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu",
-        "Nord-Ubangi",
-        "Tshopo"
-      ]
-    },
-    {
       "title": "Report of the Regional Immunization Technical Advisory Group meeting, Addis Ababa, July 2026",
       "titleFr": null,
       "url": "https://www.afro.who.int/publications/report-regional-immunization-technical-advisory-group-meeting-addis-ababa-july-2026",
@@ -509,7 +454,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "ReliefWeb",
       "state": "updated",
-      "message": "20 publications récentes trouvées."
+      "message": "19 publications récentes trouvées."
     },
     {
       "name": "GNews",
