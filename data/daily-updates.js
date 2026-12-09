@@ -1,6 +1,91 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-08T15:20:14.2839513+00:00",
+  "updatedAt": "2026-12-09T17:45:46.1166349+00:00",
   "items": [
+    {
+      "title": "South Sudan: Humanitarian Snapshot (November 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-snapshot-november-2026",
+      "publishedAt": "2026-12-09T15:22:40.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/nigeria/nigeria-declared-ebola-free-victory-preparedness-and-continental-solidarity",
+      "publishedAt": "2026-12-09T12:45:53.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Nigeria ends Ebola outbreak after stopping further transmission",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/nigeria/nigeria-ends-ebola-outbreak-after-stopping-further-transmission",
+      "publishedAt": "2026-12-09T07:57:17.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Congo BVD Preparedness 2026 - DREF Operation Update (MDRCG031)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/congo/congo-bvd-preparedness-2026-dref-operation-update-mdrcg031",
+      "publishedAt": "2026-12-09T03:39:33.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Sud-Ubangi"
+      ]
+    },
+    {
+      "title": "DR Congo: Ebola deaths top 6,000 in DRC as millions struggle against acute hunger - CARE",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-deaths-top-6000-drc-millions-struggle-against-acute-hunger-care",
+      "publishedAt": "2026-12-08T22:33:04.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Kivu"
+      ]
+    },
+    {
+      "title": "DR Congo: UNICEF issues emergency tender to secure Bundibugyo virus vaccines amid deadly Ebola outbreak",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola-outbreak",
+      "publishedAt": "2026-12-08T15:33:20.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "World: Gavi-GPEI Boards Move Integrated Planning, Integrated Delivery",
       "titleFr": null,
@@ -75,9 +160,9 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "DR Congo's Pygmy communities see ancestral forest traditions transformed by war and Ebola",
+      "title": "DR Congo's Pygmy communities see way of life transformed by war and Ebola",
       "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-ancestral-forest-traditions-transformed-by-war-and-ebola/",
+      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-way-of-life-transformed-by-war-and-ebola/",
       "publishedAt": "2026-12-07T12:38:14.0000000+00:00",
       "source": "GNews",
       "publisher": "Africanews",
@@ -335,32 +420,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "UNICEF Democratic Republic of the Congo Ebola Situation Report No. 5 - 31 October 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-ebola-situation-report-no-5-31-october-2026",
-      "publishedAt": "2026-11-30T02:00:42.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Public health emergency of international concern (PHEIC) Epidemic of Ebola Bundibugyo virus disease in the Democratic Republic of the Congo: temporary recommendations, November 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/public-health-emergency-international-concern-pheic-epidemic-ebola-bundibugyo-virus-disease-democratic-republic-congo-temporary-recommendations-november-2026",
-      "publishedAt": "2026-11-30T00:45:29.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)",
       "titleFr": null,
       "url": "https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026",
@@ -372,64 +431,6 @@ window.RDC_DAILY_UPDATES = {
       "rdcRelated": false,
       "epidemicRelated": true,
       "provinces": []
-    },
-    {
-      "title": "World: Major new funding announced for Gavi’s malaria vaccine programme",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/world/major-new-funding-announced-gavis-malaria-vaccine-programme",
-      "publishedAt": "2026-11-27T09:33:06.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "South Sudan Health Cluster Strategy 2027",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/south-sudan/south-sudan-health-cluster-strategy-2027",
-      "publishedAt": "2026-11-27T02:06:03.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "DR Congo: Ituri: MONUSCO steps up interventions to protect civilians amid resurgence of violence in Djugu",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/ituri-monusco-steps-interventions-protect-civilians-amid-resurgence-violence-djugu",
-      "publishedAt": "2026-11-26T04:31:06.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri"
-      ]
-    },
-    {
-      "title": "DR Congo: Bundibugyo Ebola virus | Continental preparedness and response plan: November 2026 - May 2027",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/bundibugyo-ebola-virus-continental-preparedness-and-response-plan-november-2026-may-2027",
-      "publishedAt": "2026-11-25T08:18:13.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu",
-        "Tshopo"
-      ]
     },
     {
       "title": "Report of the Regional Immunization Technical Advisory Group meeting, Addis Ababa, July 2026",
