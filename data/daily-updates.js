@@ -1,6 +1,45 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-09T17:45:46.1166349+00:00",
+  "updatedAt": "2026-12-10T19:26:27.8799008+00:00",
   "items": [
+    {
+      "title": "Central African Republic: Situation Report No. 97, as of 8 December 2026",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-97-8-december-2026",
+      "publishedAt": "2026-12-10T15:45:45.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+      "titleFr": null,
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+      "publishedAt": "2026-12-10T04:07:08.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Al Jazeera",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "UN calls for six-month truce in Congo to tackle Ebola",
+      "titleFr": null,
+      "url": "https://morningstaronline.co.uk/article/un-calls-six-months-congo-truce-tackle-ebola",
+      "publishedAt": "2026-12-10T00:00:00.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The Morning Star",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "South Sudan: Humanitarian Snapshot (November 2026)",
       "titleFr": null,
@@ -160,9 +199,9 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "DR Congo's Pygmy communities see way of life transformed by war and Ebola",
+      "title": "DR Congo's Pygmy communities see ancestral forest traditions transformed by war and Ebola",
       "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-way-of-life-transformed-by-war-and-ebola/",
+      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-ancestral-forest-traditions-transformed-by-war-and-ebola/",
       "publishedAt": "2026-12-07T12:38:14.0000000+00:00",
       "source": "GNews",
       "publisher": "Africanews",
@@ -259,32 +298,6 @@ window.RDC_DAILY_UPDATES = {
       "category": "media",
       "language": "en",
       "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Deadly fighting derails Ebola response in DR Congo",
-      "titleFr": null,
-      "url": "https://www.manilatimes.net/2026/12/07/world/un-news/deadly-fighting-derails-ebola-response-in-dr-congo/2484534",
-      "publishedAt": "2026-12-06T23:21:00.0000000+00:00",
-      "source": "GNews",
-      "publisher": "The Manila Times",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Mid North Coast resident to be tested for Ebola after returning from DR Congo",
-      "titleFr": null,
-      "url": "https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576",
-      "publishedAt": "2026-12-06T21:39:59.0000000+00:00",
-      "source": "GNews",
-      "publisher": "ABC (Australian Broadcasting Corporation)",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
       "epidemicRelated": true,
       "provinces": []
     },
@@ -405,19 +418,6 @@ window.RDC_DAILY_UPDATES = {
         "Kinshasa",
         "Sud-Kivu"
       ]
-    },
-    {
-      "title": "DR Congo: Multi-Country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 28 (16 - 22 November 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-28-16-22-november-2026",
-      "publishedAt": "2026-11-30T11:03:13.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
     },
     {
       "title": "WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)",
