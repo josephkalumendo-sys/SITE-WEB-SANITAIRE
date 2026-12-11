@@ -1,6 +1,78 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-10T19:26:27.8799008+00:00",
+  "updatedAt": "2026-12-11T20:39:11.1735612+00:00",
   "items": [
+    {
+      "title": "“May God help our government solve this problem.” Perceptions, suggestions and fears of people living at the centre of the Ebola outbreak - Bulletin | Democratic Republic of the Congo | 9 June 2026",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/may-god-help-our-government-solve-problem-perceptions-suggestions-and-fears-people-living-centre-ebola-outbreak-bulletin-democratic-republic-congo-9-june-2026",
+      "publishedAt": "2026-12-11T05:31:08.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Kivu"
+      ]
+    },
+    {
+      "title": "DR Congo: “May my children never again depend on humanitarian aid.” Community perspectives on wellbeing, aid and the future in North Kivu and South Kivu - DRC | December 2026",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/may-my-children-never-again-depend-humanitarian-aid-community-perspectives-wellbeing-aid-and-future-north-kivu-and-south-kivu-drc-december-2026",
+      "publishedAt": "2026-12-11T05:23:26.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Nord-Kivu",
+        "Sud-Kivu"
+      ]
+    },
+    {
+      "title": "DR Congo: Ebola Response: Six-Month Update",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-response-six-month-update",
+      "publishedAt": "2026-12-10T19:47:47.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "DR Congo: UNFPA Democratic Republic of Congo Situation Report (July - September 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/unfpa-democratic-republic-congo-situation-report-july-september-2026",
+      "publishedAt": "2026-12-10T17:03:09.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "World: Remarks by UNICEF Executive Director Catherine Russell at the launch of the UNICEF Humanitarian Action for Children Appeal 2027",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/world/remarks-unicef-executive-director-catherine-russell-launch-unicef-humanitarian-action-children-appeal-2027",
+      "publishedAt": "2026-12-10T16:33:06.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "Central African Republic: Situation Report No. 97, as of 8 December 2026",
       "titleFr": null,
@@ -199,9 +271,9 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "DR Congo's Pygmy communities see ancestral forest traditions transformed by war and Ebola",
+      "title": "DR Congo's Pygmy communities see way of life transformed by war and Ebola",
       "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-ancestral-forest-traditions-transformed-by-war-and-ebola/",
+      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-way-of-life-transformed-by-war-and-ebola/",
       "publishedAt": "2026-12-07T12:38:14.0000000+00:00",
       "source": "GNews",
       "publisher": "Africanews",
@@ -227,7 +299,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "title": "Ebola Outbreak Eases in Parts of DR Congo, but Insecurity Threatens Containment",
       "titleFr": null,
-      "url": "https://www.lokmattimes.com/international/ebola-outbreak-eases-in-parts-of-dr-congo-but-insecurity-threatens-containment-a001-w02-1/",
+      "url": "https://www.lokmattimes.com/health/ebola-outbreak-eases-in-parts-of-dr-congo-but-insecurity-threatens-containment-a001-w02/",
       "publishedAt": "2026-12-07T11:52:32.0000000+00:00",
       "source": "GNews",
       "publisher": "Lokmat Times",
@@ -333,91 +405,6 @@ window.RDC_DAILY_UPDATES = {
       "rdcRelated": true,
       "epidemicRelated": true,
       "provinces": []
-    },
-    {
-      "title": "One year on, dwindling humanitarian support threatens gains for refugee children in Burundi amid renewed population movements – UNICEF",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/burundi/one-year-dwindling-humanitarian-support-threatens-gains-refugee-children-burundi-amid-renewed-population-movements-unicef",
-      "publishedAt": "2026-12-04T01:21:34.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Sud-Kivu"
-      ]
-    },
-    {
-      "title": "Reuniting families in the Democratic Republic of the Congo",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/reuniting-families-democratic-republic-congo",
-      "publishedAt": "2026-12-03T14:12:46.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Haut-Katanga",
-        "Haut-Lomami",
-        "Ituri",
-        "Kasaï",
-        "Kasaï-Oriental",
-        "Kinshasa",
-        "Nord-Kivu",
-        "Sud-Kivu",
-        "Tanganyika"
-      ]
-    },
-    {
-      "title": "DR Congo: When Neglect Turns Deadly: How Years of Underinvestment Left the DRC Vulnerable to its Worst Ebola Outbreak",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/when-neglect-turns-deadly-how-years-underinvestment-left-drc-vulnerable-its-worst-ebola-outbreak",
-      "publishedAt": "2026-12-01T22:33:05.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Sud-Kivu"
-      ]
-    },
-    {
-      "title": "DR Congo: West and Central Africa: Latest Events at a glance (23–30 November 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/west-and-central-africa-latest-events-glance-23-30-november-2026",
-      "publishedAt": "2026-12-01T16:55:55.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri"
-      ]
-    },
-    {
-      "title": "Democratic Republic of the Congo: South Kivu clashes threaten civilians and block care for casualties [EN/PT]",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-south-kivu-clashes-threaten-civilians-and-block-care-casualties-enpt",
-      "publishedAt": "2026-12-01T09:54:36.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Kinshasa",
-        "Sud-Kivu"
-      ]
     },
     {
       "title": "WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)",
