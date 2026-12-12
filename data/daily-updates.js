@@ -1,6 +1,45 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-11T20:39:11.1735612+00:00",
+  "updatedAt": "2026-12-12T19:26:28.6890564+00:00",
   "items": [
+    {
+      "title": "Ebola Outbreak In DR Congo Crosses 13,000 Cases, 6,500 Deaths: UN Report",
+      "titleFr": null,
+      "url": "https://www.ndtv.com/health/ebola-outbreak-in-dr-congo-crosses-13-000-cases-6-500-deaths-un-report-12450775",
+      "publishedAt": "2026-12-12T05:59:02.0000000+00:00",
+      "source": "GNews",
+      "publisher": "NDTV.com",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+      "titleFr": null,
+      "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+      "publishedAt": "2026-12-11T15:02:33.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Al Jazeera",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "DR Congo Ebola cases top 13,000 as UN warns outbreak shows no signs of slowing",
+      "titleFr": null,
+      "url": "https://www.lokmattimes.com/international/dr-congo-ebola-cases-top-13000-as-un-warns-outbreak-shows-no-signs-of-slowing-a001-w02-1/",
+      "publishedAt": "2026-12-11T13:02:49.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Lokmat Times",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "“May God help our government solve this problem.” Perceptions, suggestions and fears of people living at the centre of the Ebola outbreak - Bulletin | Democratic Republic of the Congo | 9 June 2026",
       "titleFr": null,
@@ -271,9 +310,9 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "DR Congo's Pygmy communities see way of life transformed by war and Ebola",
+      "title": "DR Congo's Pygmy communities see ancestral forest traditions transformed by war and Ebola",
       "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-way-of-life-transformed-by-war-and-ebola/",
+      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-ancestral-forest-traditions-transformed-by-war-and-ebola/",
       "publishedAt": "2026-12-07T12:38:14.0000000+00:00",
       "source": "GNews",
       "publisher": "Africanews",
@@ -290,19 +329,6 @@ window.RDC_DAILY_UPDATES = {
       "publishedAt": "2026-12-07T12:31:25.0000000+00:00",
       "source": "GNews",
       "publisher": "Africanews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Ebola Outbreak Eases in Parts of DR Congo, but Insecurity Threatens Containment",
-      "titleFr": null,
-      "url": "https://www.lokmattimes.com/health/ebola-outbreak-eases-in-parts-of-dr-congo-but-insecurity-threatens-containment-a001-w02/",
-      "publishedAt": "2026-12-07T11:52:32.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Lokmat Times",
       "category": "media",
       "language": "en",
       "rdcRelated": true,
@@ -335,19 +361,6 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "Native Pygmy hunters dodge rebels, Ebola in Congo jungle",
-      "titleFr": null,
-      "url": "https://www.bangkokpost.com/world/3367981/native-pygmy-hunters-dodge-rebels-ebola-in-congo-jungle",
-      "publishedAt": "2026-12-07T07:45:00.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Bangkok Post",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "World: Global Humanitarian Overview 2027 (7 December 2026)",
       "titleFr": null,
       "url": "https://reliefweb.int/report/world/global-humanitarian-overview-2027-7-december-2026",
@@ -356,19 +369,6 @@ window.RDC_DAILY_UPDATES = {
       "publisher": "ReliefWeb",
       "category": "humanitarian",
       "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "'Low risk': tests after man's return from Ebola hotbed",
-      "titleFr": null,
-      "url": "https://www.canberratimes.com.au/story/9404109/low-risk-tests-after-mans-return-from-ebola-hotbed/",
-      "publishedAt": "2026-12-07T01:09:20.0000000+00:00",
-      "source": "GNews",
-      "publisher": "The Canberra Times",
-      "category": "media",
-      "language": "en",
       "rdcRelated": false,
       "epidemicRelated": true,
       "provinces": []
