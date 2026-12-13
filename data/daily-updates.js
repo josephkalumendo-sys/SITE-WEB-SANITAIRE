@@ -1,5 +1,5 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-12T19:26:28.6890564+00:00",
+  "updatedAt": "2026-12-13T18:56:51.0791361+00:00",
   "items": [
     {
       "title": "Ebola Outbreak In DR Congo Crosses 13,000 Cases, 6,500 Deaths: UN Report",
