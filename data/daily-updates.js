@@ -1,6 +1,34 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-13T18:56:51.0791361+00:00",
+  "updatedAt": "2026-12-14T20:38:09.6268316+00:00",
   "items": [
+    {
+      "title": "World: KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/world/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children-across-africa-and-asia",
+      "publishedAt": "2026-12-14T13:03:07.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Designer turns DR Congo's Kivu Fashion Week runway into Ebola warning",
+      "titleFr": null,
+      "url": "https://www.africanews.com/2026/12/14/designer-turns-dr-congos-kivu-fashion-week-runway-into-ebola-warning/",
+      "publishedAt": "2026-12-14T07:04:26.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Africanews",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Nord-Kivu"
+      ]
+    },
     {
       "title": "Ebola Outbreak In DR Congo Crosses 13,000 Cases, 6,500 Deaths: UN Report",
       "titleFr": null,
@@ -15,6 +43,32 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
+      "title": "DR Congo: Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 30 (30 November - 6 December 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-30-30-november-6-december-2026",
+      "publishedAt": "2026-12-11T17:03:22.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "World: UNFPA’s Global Humanitarian Appeal 2027: Humanitarian Action Overview",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/world/unfpas-global-humanitarian-appeal-2027-humanitarian-action-overview",
+      "publishedAt": "2026-12-11T15:25:27.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
       "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
       "titleFr": null,
       "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
@@ -22,6 +76,19 @@ window.RDC_DAILY_UPDATES = {
       "source": "GNews",
       "publisher": "Al Jazeera",
       "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "DR Congo: Gavi Board restores support for critical vaccine programmes, deepens investment in health",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
+      "publishedAt": "2026-12-11T14:33:07.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
       "language": "en",
       "rdcRelated": true,
       "epidemicRelated": true,
@@ -310,97 +377,13 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "DR Congo's Pygmy communities see ancestral forest traditions transformed by war and Ebola",
+      "title": "DR Congo's Pygmy communities see way of life transformed by war and Ebola",
       "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-ancestral-forest-traditions-transformed-by-war-and-ebola/",
+      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-way-of-life-transformed-by-war-and-ebola/",
       "publishedAt": "2026-12-07T12:38:14.0000000+00:00",
       "source": "GNews",
       "publisher": "Africanews",
       "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Nigeria declares Ebola-free status as deadly outbreak continues to ravage DR Congo",
-      "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/07/nigeria-declares-ebola-free-status-as-deadly-outbreak-continues-to-ravage-dr-congo/",
-      "publishedAt": "2026-12-07T12:31:25.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Africanews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Mobility in and around the health zones affected by the 2026 Bundibugyo Ebola outbreak in the Democratic Republic of the Congo — Cohort time shares per origin and destination health zone, based on privacy-secure",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/mobility-and-around-health-zones-affected-2026-bundibugyo-ebola-outbreak-democratic-republic-congo-cohort-time-shares-origin-and-destination-health-zone-based-privacy-secure",
-      "publishedAt": "2026-12-07T10:53:32.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Bas-Uele",
-        "Équateur",
-        "Haut-Uele",
-        "Ituri",
-        "Kinshasa",
-        "Mongala",
-        "Nord-Kivu",
-        "Nord-Ubangi",
-        "Sud-Kivu",
-        "Sud-Ubangi",
-        "Tshopo"
-      ]
-    },
-    {
-      "title": "World: Global Humanitarian Overview 2027 (7 December 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/world/global-humanitarian-overview-2027-7-december-2026",
-      "publishedAt": "2026-12-07T07:05:26.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (4 December 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-4-december-2026",
-      "publishedAt": "2026-12-04T21:33:09.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu",
-        "Nord-Ubangi",
-        "Sud-Kivu",
-        "Sud-Ubangi",
-        "Tshopo"
-      ]
-    },
-    {
-      "title": "DR Congo: Multi-country Bundibugyo Ebola virus Disease response Situation Report No. 29 | 23–29 November 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-response-situation-report-no-29-23-29-november-2026",
-      "publishedAt": "2026-12-04T16:33:07.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
       "language": "en",
       "rdcRelated": true,
       "epidemicRelated": true,
@@ -418,26 +401,13 @@ window.RDC_DAILY_UPDATES = {
       "rdcRelated": false,
       "epidemicRelated": true,
       "provinces": []
-    },
-    {
-      "title": "Report of the Regional Immunization Technical Advisory Group meeting, Addis Ababa, July 2026",
-      "titleFr": null,
-      "url": "https://www.afro.who.int/publications/report-regional-immunization-technical-advisory-group-meeting-addis-ababa-july-2026",
-      "publishedAt": "2026-11-16T13:50:32.0000000+00:00",
-      "source": "OMS Afrique",
-      "publisher": "OMS Afrique",
-      "category": "official",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
     }
   ],
   "sources": [
     {
       "name": "OMS Afrique",
       "state": "updated",
-      "message": "3 publications récentes trouvées."
+      "message": "2 publications récentes trouvées."
     },
     {
       "name": "ReliefWeb",
