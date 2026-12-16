@@ -1,6 +1,49 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-14T20:38:09.6268316+00:00",
+  "updatedAt": "2026-12-16T00:09:30.1831894+00:00",
   "items": [
+    {
+      "title": "Nigeria: West and Central Africa: Latest Events at a glance (8–14 December 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
+      "publishedAt": "2026-12-15T14:12:07.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Kivu"
+      ]
+    },
+    {
+      "title": "Meningitis bulletin, weeks 45–48, 2026",
+      "titleFr": null,
+      "url": "https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026",
+      "publishedAt": "2026-12-15T10:46:14.0000000+00:00",
+      "source": "OMS Afrique",
+      "publisher": "OMS Afrique",
+      "category": "official",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Sudan: IRC 2027 Emergency Watchlist: Forever wars, fewer limits",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/sudan/irc-2027-emergency-watchlist-forever-wars-fewer-limits",
+      "publishedAt": "2026-12-15T05:33:29.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "World: KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
       "titleFr": null,
@@ -97,7 +140,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "title": "DR Congo Ebola cases top 13,000 as UN warns outbreak shows no signs of slowing",
       "titleFr": null,
-      "url": "https://www.lokmattimes.com/international/dr-congo-ebola-cases-top-13000-as-un-warns-outbreak-shows-no-signs-of-slowing-a001-w02-1/",
+      "url": "https://www.lokmattimes.com/health/dr-congo-ebola-cases-top-13000-as-un-warns-outbreak-shows-no-signs-of-slowing-a001-w02/",
       "publishedAt": "2026-12-11T13:02:49.0000000+00:00",
       "source": "GNews",
       "publisher": "Lokmat Times",
@@ -105,7 +148,9 @@ window.RDC_DAILY_UPDATES = {
       "language": "en",
       "rdcRelated": true,
       "epidemicRelated": true,
-      "provinces": []
+      "provinces": [
+        "Kinshasa"
+      ]
     },
     {
       "title": "“May God help our government solve this problem.” Perceptions, suggestions and fears of people living at the centre of the Ebola outbreak - Bulletin | Democratic Republic of the Congo | 9 June 2026",
@@ -317,36 +362,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "World: Gavi Alliance and Global Polio Eradication Initiative Boards move from integrated planning to integrated delivery at Third Joint Session | GPEI",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/world/gavi-alliance-and-global-polio-eradication-initiative-boards-move-integrated-planning-integrated-delivery-third-joint-session-gpei",
-      "publishedAt": "2026-12-08T09:03:05.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 29, Data as of 29 November 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-29-data-29-november-2026",
-      "publishedAt": "2026-12-07T16:33:08.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu",
-        "Tshopo"
-      ]
-    },
-    {
       "title": "Government declares Nigeria Ebola-free after 42 days without infection",
       "titleFr": null,
       "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection",
@@ -407,7 +422,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "OMS Afrique",
       "state": "updated",
-      "message": "2 publications récentes trouvées."
+      "message": "3 publications récentes trouvées."
     },
     {
       "name": "ReliefWeb",
