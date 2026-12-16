@@ -1,6 +1,23 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-16T00:09:30.1831894+00:00",
+  "updatedAt": "2026-12-16T15:14:05.6197293+00:00",
   "items": [
+    {
+      "title": "Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 30, Data as of 6 December 2026",
+      "titleFr": null,
+      "url": "https://www.afro.who.int/countries/nigeria/publication/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
+      "publishedAt": "2026-12-16T10:08:14.0000000+00:00",
+      "source": "OMS Afrique",
+      "publisher": "OMS Afrique",
+      "category": "official",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Tshopo"
+      ]
+    },
     {
       "title": "Nigeria: West and Central Africa: Latest Events at a glance (8–14 December 2026)",
       "titleFr": null,
@@ -17,6 +34,19 @@ window.RDC_DAILY_UPDATES = {
         "Nord-Kivu",
         "Sud-Kivu"
       ]
+    },
+    {
+      "title": "Case fatality rate reaches 50 per cent in DR Congo's Ebola outbreak",
+      "titleFr": null,
+      "url": "https://www.lokmattimes.com/health/case-fatality-rate-reaches-50-per-cent-in-dr-congos-ebola-outbreak-a001-w02/",
+      "publishedAt": "2026-12-15T12:49:06.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Lokmat Times",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
     },
     {
       "title": "Meningitis bulletin, weeks 45–48, 2026",
@@ -392,19 +422,6 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "DR Congo's Pygmy communities see way of life transformed by war and Ebola",
-      "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/07/dr-congos-pygmy-communities-see-way-of-life-transformed-by-war-and-ebola/",
-      "publishedAt": "2026-12-07T12:38:14.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Africanews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)",
       "titleFr": null,
       "url": "https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026",
@@ -422,7 +439,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "OMS Afrique",
       "state": "updated",
-      "message": "3 publications récentes trouvées."
+      "message": "4 publications récentes trouvées."
     },
     {
       "name": "ReliefWeb",
