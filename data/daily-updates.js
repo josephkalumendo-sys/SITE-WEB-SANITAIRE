@@ -1,6 +1,83 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-16T15:14:05.6197293+00:00",
+  "updatedAt": "2026-12-17T10:52:08.3262544+00:00",
   "items": [
+    {
+      "title": "Insecurity hampers Democratic Republic of the Congo’s Ebola response",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/insecurity-hampers-democratic-republic-congos-ebola-response",
+      "publishedAt": "2026-12-17T08:20:25.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu"
+      ]
+    },
+    {
+      "title": "DR Congo: DRC: As fastest-growing Ebola outbreak on record spreads, nearly 45% of IRC-surveyed households delay or avoid care out of fear",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/drc-fastest-growing-ebola-outbreak-record-spreads-nearly-45-irc-surveyed-households-delay-or-avoid-care-out-fear",
+      "publishedAt": "2026-12-17T07:33:06.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Sud-Kivu",
+        "Tanganyika"
+      ]
+    },
+    {
+      "title": "Angola: Humanitarian Action for Children 2027 - Eastern and Southern Africa Region",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/angola/humanitarian-action-children-2027-eastern-and-southern-africa-region",
+      "publishedAt": "2026-12-17T04:35:39.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "DR Congo: From Community Voice to Operational Action: How community feedback uncovered a hidden driver of mistrust in the Ebola response in Ituri, DRC",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/community-voice-operational-action-how-community-feedback-uncovered-hidden-driver-mistrust-ebola-response-ituri-drc",
+      "publishedAt": "2026-12-17T02:17:47.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri"
+      ]
+    },
+    {
+      "title": "DR Congo: Fleeing violence, facing Ebola: The double threat facing displaced people in Ituri | NRC",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/fleeing-violence-facing-ebola-double-threat-facing-displaced-people-ituri-nrc",
+      "publishedAt": "2026-12-16T16:03:08.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri"
+      ]
+    },
     {
       "title": "Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 30, Data as of 6 December 2026",
       "titleFr": null,
@@ -333,65 +410,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "Congo BVD Preparedness 2026 - DREF Operation Update (MDRCG031)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/congo/congo-bvd-preparedness-2026-dref-operation-update-mdrcg031",
-      "publishedAt": "2026-12-09T03:39:33.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Sud-Ubangi"
-      ]
-    },
-    {
-      "title": "DR Congo: Ebola deaths top 6,000 in DRC as millions struggle against acute hunger - CARE",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-deaths-top-6000-drc-millions-struggle-against-acute-hunger-care",
-      "publishedAt": "2026-12-08T22:33:04.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu",
-        "Sud-Kivu"
-      ]
-    },
-    {
-      "title": "DR Congo: UNICEF issues emergency tender to secure Bundibugyo virus vaccines amid deadly Ebola outbreak",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola-outbreak",
-      "publishedAt": "2026-12-08T15:33:20.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "World: Gavi-GPEI Boards Move Integrated Planning, Integrated Delivery",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/world/gavi-gpei-boards-move-integrated-planning-integrated-delivery",
-      "publishedAt": "2026-12-08T10:33:05.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "Government declares Nigeria Ebola-free after 42 days without infection",
       "titleFr": null,
       "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection",
@@ -444,7 +462,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "ReliefWeb",
       "state": "updated",
-      "message": "19 publications récentes trouvées."
+      "message": "20 publications récentes trouvées."
     },
     {
       "name": "GNews",
