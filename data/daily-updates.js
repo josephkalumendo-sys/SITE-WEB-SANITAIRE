@@ -1,6 +1,47 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-17T10:52:08.3262544+00:00",
+  "updatedAt": "2026-12-18T10:26:08.9145854+00:00",
   "items": [
+    {
+      "title": "Burundi: Humanitarian Action for Children 2027 - Protecting children amid overlapping crises in the Great Lakes",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/burundi/humanitarian-action-children-2027-protecting-children-amid-overlapping-crises-great-lakes",
+      "publishedAt": "2026-12-18T06:30:04.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/who-director-general-returns-democratic-republic-congo-stress-need-peace-support-fight-against-ebola",
+      "publishedAt": "2026-12-18T00:45:10.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Congo Armed Violence Makes Ebola Fight 'Nearly Impossible'",
+      "titleFr": null,
+      "url": "https://www.ndtv.com/health/congo-armed-violence-makes-ebola-fight-nearly-impossible-12476786",
+      "publishedAt": "2026-12-17T14:10:53.0000000+00:00",
+      "source": "GNews",
+      "publisher": "NDTV.com",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Nord-Kivu"
+      ]
+    },
     {
       "title": "Insecurity hampers Democratic Republic of the Congo’s Ebola response",
       "titleFr": null,
@@ -14,6 +55,21 @@ window.RDC_DAILY_UPDATES = {
       "epidemicRelated": true,
       "provinces": [
         "Ituri",
+        "Nord-Kivu"
+      ]
+    },
+    {
+      "title": "DR Congo violence makes Ebola fight ‘nearly impossible’",
+      "titleFr": null,
+      "url": "https://www.bangkokpost.com/world/3374129/dr-congo-violence-makes-ebola-fight-nearly-impossible",
+      "publishedAt": "2026-12-17T07:45:00.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Bangkok Post",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
         "Nord-Kivu"
       ]
     },
@@ -247,7 +303,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "title": "DR Congo Ebola cases top 13,000 as UN warns outbreak shows no signs of slowing",
       "titleFr": null,
-      "url": "https://www.lokmattimes.com/health/dr-congo-ebola-cases-top-13000-as-un-warns-outbreak-shows-no-signs-of-slowing-a001-w02/",
+      "url": "https://www.lokmattimes.com/international/dr-congo-ebola-cases-top-13000-as-un-warns-outbreak-shows-no-signs-of-slowing-a001-w02-1/",
       "publishedAt": "2026-12-11T13:02:49.0000000+00:00",
       "source": "GNews",
       "publisher": "Lokmat Times",
@@ -255,9 +311,7 @@ window.RDC_DAILY_UPDATES = {
       "language": "en",
       "rdcRelated": true,
       "epidemicRelated": true,
-      "provinces": [
-        "Kinshasa"
-      ]
+      "provinces": []
     },
     {
       "title": "“May God help our government solve this problem.” Perceptions, suggestions and fears of people living at the centre of the Ebola outbreak - Bulletin | Democratic Republic of the Congo | 9 June 2026",
@@ -345,32 +399,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-      "titleFr": null,
-      "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
-      "publishedAt": "2026-12-10T04:07:08.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Al Jazeera",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "UN calls for six-month truce in Congo to tackle Ebola",
-      "titleFr": null,
-      "url": "https://morningstaronline.co.uk/article/un-calls-six-months-congo-truce-tackle-ebola",
-      "publishedAt": "2026-12-10T00:00:00.0000000+00:00",
-      "source": "GNews",
-      "publisher": "The Morning Star",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "South Sudan: Humanitarian Snapshot (November 2026)",
       "titleFr": null,
       "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-snapshot-november-2026",
@@ -379,45 +407,6 @@ window.RDC_DAILY_UPDATES = {
       "publisher": "ReliefWeb",
       "category": "humanitarian",
       "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/nigeria/nigeria-declared-ebola-free-victory-preparedness-and-continental-solidarity",
-      "publishedAt": "2026-12-09T12:45:53.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Nigeria ends Ebola outbreak after stopping further transmission",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/nigeria/nigeria-ends-ebola-outbreak-after-stopping-further-transmission",
-      "publishedAt": "2026-12-09T07:57:17.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
-      "titleFr": null,
-      "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection",
-      "publishedAt": "2026-12-07T16:22:49.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Al Jazeera",
-      "category": "media",
-      "language": "en",
       "rdcRelated": false,
       "epidemicRelated": true,
       "provinces": []
