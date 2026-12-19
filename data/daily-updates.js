@@ -1,6 +1,74 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-18T10:26:08.9145854+00:00",
+  "updatedAt": "2026-12-19T09:56:14.6161534+00:00",
   "items": [
+    {
+      "title": "DR Congo: IOM Multi-Country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 31 (7 - 13 December 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-13-december-2026",
+      "publishedAt": "2026-12-18T15:26:46.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "W.H.O. Chief Tedros Returns to DR Congo as Locals Firebomb Ebola Center",
+      "titleFr": null,
+      "url": "https://www.breitbart.com/africa/2026/12/18/w-h-o-chief-tedros-returns-to-dr-congo-as-locals-firebomb-ebola-treatment-center/",
+      "publishedAt": "2026-12-18T14:44:12.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Breitbart News Network",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "World: Attacks on Health Care Bi-Monthly News Brief, 16 - 30 November 2026",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-16-30-november-2026",
+      "publishedAt": "2026-12-18T13:56:26.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu"
+      ]
+    },
+    {
+      "title": "DR Congo: Commission provides additional €3.4 million to World Health Organization to tackle Ebola and strengthen preparedness for future outbreaks",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-preparedness-future-outbreaks",
+      "publishedAt": "2026-12-18T12:03:05.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Six in Ten Ebola Deaths in DR Congo Have Occurred Outside Treatment Centres, WHO Says",
+      "titleFr": null,
+      "url": "https://www.devdiscourse.com/article/health/4022801-six-in-ten-ebola-deaths-in-dr-congo-have-occurred-outside-treatment-centres-who-says",
+      "publishedAt": "2026-12-18T07:11:16.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Devdiscourse",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "Burundi: Humanitarian Action for Children 2027 - Protecting children amid overlapping crises in the Great Lakes",
       "titleFr": null,
@@ -22,6 +90,19 @@ window.RDC_DAILY_UPDATES = {
       "source": "ReliefWeb",
       "publisher": "ReliefWeb",
       "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "WHO head travels to DR Congo to help fight against Ebola",
+      "titleFr": null,
+      "url": "https://morningstaronline.co.uk/article/who-head-travels-dr-congo-help-fight-against-ebola",
+      "publishedAt": "2026-12-18T00:00:00.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The Morning Star",
+      "category": "media",
       "language": "en",
       "rdcRelated": true,
       "epidemicRelated": true,
@@ -169,9 +250,9 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "Case fatality rate reaches 50 per cent in DR Congo's Ebola outbreak",
+      "title": "Case fatality rate reaches 50 pc in DR Congo's Ebola outbreak",
       "titleFr": null,
-      "url": "https://www.lokmattimes.com/health/case-fatality-rate-reaches-50-per-cent-in-dr-congos-ebola-outbreak-a001-w02/",
+      "url": "https://www.lokmattimes.com/international/case-fatality-rate-reaches-50-pc-in-dr-congos-ebola-outbreak-a001-w02/",
       "publishedAt": "2026-12-15T12:49:06.0000000+00:00",
       "source": "GNews",
       "publisher": "Lokmat Times",
@@ -179,7 +260,9 @@ window.RDC_DAILY_UPDATES = {
       "language": "en",
       "rdcRelated": true,
       "epidemicRelated": true,
-      "provinces": []
+      "provinces": [
+        "Kinshasa"
+      ]
     },
     {
       "title": "Meningitis bulletin, weeks 45–48, 2026",
@@ -275,19 +358,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
-      "titleFr": null,
-      "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
-      "publishedAt": "2026-12-11T15:02:33.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Al Jazeera",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "DR Congo: Gavi Board restores support for critical vaccine programmes, deepens investment in health",
       "titleFr": null,
       "url": "https://reliefweb.int/report/democratic-republic-congo/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
@@ -295,19 +365,6 @@ window.RDC_DAILY_UPDATES = {
       "source": "ReliefWeb",
       "publisher": "ReliefWeb",
       "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "DR Congo Ebola cases top 13,000 as UN warns outbreak shows no signs of slowing",
-      "titleFr": null,
-      "url": "https://www.lokmattimes.com/international/dr-congo-ebola-cases-top-13000-as-un-warns-outbreak-shows-no-signs-of-slowing-a001-w02-1/",
-      "publishedAt": "2026-12-11T13:02:49.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Lokmat Times",
-      "category": "media",
       "language": "en",
       "rdcRelated": true,
       "epidemicRelated": true,
@@ -369,45 +426,6 @@ window.RDC_DAILY_UPDATES = {
       "category": "humanitarian",
       "language": "unknown",
       "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "World: Remarks by UNICEF Executive Director Catherine Russell at the launch of the UNICEF Humanitarian Action for Children Appeal 2027",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/world/remarks-unicef-executive-director-catherine-russell-launch-unicef-humanitarian-action-children-appeal-2027",
-      "publishedAt": "2026-12-10T16:33:06.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Central African Republic: Situation Report No. 97, as of 8 December 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-situation-report-no-97-8-december-2026",
-      "publishedAt": "2026-12-10T15:45:45.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "South Sudan: Humanitarian Snapshot (November 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-snapshot-november-2026",
-      "publishedAt": "2026-12-09T15:22:40.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": false,
       "epidemicRelated": true,
       "provinces": []
     },
