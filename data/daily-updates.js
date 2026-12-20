@@ -1,6 +1,45 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-19T09:56:14.6161534+00:00",
+  "updatedAt": "2026-12-20T09:59:25.6414363+00:00",
   "items": [
+    {
+      "title": "WHO chief seeks truce as Ebola outbreak worsens",
+      "titleFr": null,
+      "url": "https://www.perthnow.com.au/lifestyle/health-fitness/who-chief-seeks-truce-as-ebola-outbreak-worsens-c-23322072",
+      "publishedAt": "2026-12-19T13:33:33.0000000+00:00",
+      "source": "GNews",
+      "publisher": "PerthNow",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "IMF Approves $755M For DR Congo Amid Ebola Outbreak - Arise News",
+      "titleFr": null,
+      "url": "https://www.europesays.com/3453874/",
+      "publishedAt": "2026-12-19T09:59:05.0000000+00:00",
+      "source": "GNews",
+      "publisher": "EUROPE SAYS",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
+      "titleFr": null,
+      "url": "https://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/",
+      "publishedAt": "2026-12-19T09:49:33.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Africanews",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "DR Congo: IOM Multi-Country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 31 (7 - 13 December 2026)",
       "titleFr": null,
@@ -250,21 +289,6 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "Case fatality rate reaches 50 pc in DR Congo's Ebola outbreak",
-      "titleFr": null,
-      "url": "https://www.lokmattimes.com/international/case-fatality-rate-reaches-50-pc-in-dr-congos-ebola-outbreak-a001-w02/",
-      "publishedAt": "2026-12-15T12:49:06.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Lokmat Times",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Kinshasa"
-      ]
-    },
-    {
       "title": "Meningitis bulletin, weeks 45–48, 2026",
       "titleFr": null,
       "url": "https://www.afro.who.int/publications/meningitis-bulletin-weeks-45-48-2026",
@@ -300,34 +324,6 @@ window.RDC_DAILY_UPDATES = {
       "category": "humanitarian",
       "language": "en",
       "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "Designer turns DR Congo's Kivu Fashion Week runway into Ebola warning",
-      "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/14/designer-turns-dr-congos-kivu-fashion-week-runway-into-ebola-warning/",
-      "publishedAt": "2026-12-14T07:04:26.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Africanews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Nord-Kivu"
-      ]
-    },
-    {
-      "title": "Ebola Outbreak In DR Congo Crosses 13,000 Cases, 6,500 Deaths: UN Report",
-      "titleFr": null,
-      "url": "https://www.ndtv.com/health/ebola-outbreak-in-dr-congo-crosses-13-000-cases-6-500-deaths-un-report-12450775",
-      "publishedAt": "2026-12-12T05:59:02.0000000+00:00",
-      "source": "GNews",
-      "publisher": "NDTV.com",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
       "epidemicRelated": true,
       "provinces": []
     },
