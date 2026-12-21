@@ -1,6 +1,66 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-20T09:59:25.6414363+00:00",
+  "updatedAt": "2026-12-21T11:39:08.5679345+00:00",
   "items": [
+    {
+      "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/who-chief-concludes-dr-congo-visit-urgent-appeal-peace-stop-ebola",
+      "publishedAt": "2026-12-20T23:40:57.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Haut-Uele",
+        "Ituri",
+        "Kinshasa",
+        "Nord-Kivu"
+      ]
+    },
+    {
+      "title": "WHO chief visits Ebola-stricken area in DR Congo",
+      "titleFr": null,
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882270-20261221.htm",
+      "publishedAt": "2026-12-20T23:35:52.0000000+00:00",
+      "source": "NewsData.io",
+      "publisher": "香港電台新聞網 - Rthk",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu"
+      ]
+    },
+    {
+      "title": "Ebola treatment centres in DR Congo face increasing violence, workers warn",
+      "titleFr": null,
+      "url": "https://www.africanews.com/2026/12/21/ebola-treatment-centres-in-dr-congo-face-increasing-violence-workers-warn/",
+      "publishedAt": "2026-12-20T15:22:58.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Africanews",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak",
+      "titleFr": null,
+      "url": "https://www.europesays.com/3455935/",
+      "publishedAt": "2026-12-20T08:00:08.0000000+00:00",
+      "source": "GNews",
+      "publisher": "EUROPE SAYS",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "WHO chief seeks truce as Ebola outbreak worsens",
       "titleFr": null,
@@ -41,9 +101,58 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "DR Congo: IOM Multi-Country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 31 (7 - 13 December 2026)",
+      "title": "Disease Outbreak News: Mpox clade Ia, Germany (18 December 2026)",
       "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-13-december-2026",
+      "url": "https://reliefweb.int/report/germany/disease-outbreak-news-mpox-clade-ia-germany-18-december-2026",
+      "publishedAt": "2026-12-19T02:03:08.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Kinshasa",
+        "Sud-Kivu"
+      ]
+    },
+    {
+      "title": "Burkina Faso: Disease Outbreak News: Yellow fever - WHO African Region (18 December 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/burkina-faso/disease-outbreak-news-yellow-fever-who-african-region-18-december-2026",
+      "publishedAt": "2026-12-19T02:03:07.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (18 December 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/disease-outbreak-news-ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-18-december-2026",
+      "publishedAt": "2026-12-19T02:03:04.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Nord-Ubangi",
+        "Sud-Kivu",
+        "Sud-Ubangi",
+        "Tshopo"
+      ]
+    },
+    {
+      "title": "DR Congo: Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 31 (7 December- 13 December 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-december-13-december-2026",
       "publishedAt": "2026-12-18T15:26:46.0000000+00:00",
       "source": "ReliefWeb",
       "publisher": "ReliefWeb",
@@ -148,21 +257,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "Congo Armed Violence Makes Ebola Fight 'Nearly Impossible'",
-      "titleFr": null,
-      "url": "https://www.ndtv.com/health/congo-armed-violence-makes-ebola-fight-nearly-impossible-12476786",
-      "publishedAt": "2026-12-17T14:10:53.0000000+00:00",
-      "source": "GNews",
-      "publisher": "NDTV.com",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Nord-Kivu"
-      ]
-    },
-    {
       "title": "Insecurity hampers Democratic Republic of the Congo’s Ebola response",
       "titleFr": null,
       "url": "https://reliefweb.int/report/democratic-republic-congo/insecurity-hampers-democratic-republic-congos-ebola-response",
@@ -175,21 +269,6 @@ window.RDC_DAILY_UPDATES = {
       "epidemicRelated": true,
       "provinces": [
         "Ituri",
-        "Nord-Kivu"
-      ]
-    },
-    {
-      "title": "DR Congo violence makes Ebola fight ‘nearly impossible’",
-      "titleFr": null,
-      "url": "https://www.bangkokpost.com/world/3374129/dr-congo-violence-makes-ebola-fight-nearly-impossible",
-      "publishedAt": "2026-12-17T07:45:00.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Bangkok Post",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
         "Nord-Kivu"
       ]
     },
@@ -367,65 +446,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "“May God help our government solve this problem.” Perceptions, suggestions and fears of people living at the centre of the Ebola outbreak - Bulletin | Democratic Republic of the Congo | 9 June 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/may-god-help-our-government-solve-problem-perceptions-suggestions-and-fears-people-living-centre-ebola-outbreak-bulletin-democratic-republic-congo-9-june-2026",
-      "publishedAt": "2026-12-11T05:31:08.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu",
-        "Sud-Kivu"
-      ]
-    },
-    {
-      "title": "DR Congo: “May my children never again depend on humanitarian aid.” Community perspectives on wellbeing, aid and the future in North Kivu and South Kivu - DRC | December 2026",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/may-my-children-never-again-depend-humanitarian-aid-community-perspectives-wellbeing-aid-and-future-north-kivu-and-south-kivu-drc-december-2026",
-      "publishedAt": "2026-12-11T05:23:26.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Nord-Kivu",
-        "Sud-Kivu"
-      ]
-    },
-    {
-      "title": "DR Congo: Ebola Response: Six-Month Update",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-response-six-month-update",
-      "publishedAt": "2026-12-10T19:47:47.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "DR Congo: UNFPA Democratic Republic of Congo Situation Report (July - September 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/unfpa-democratic-republic-congo-situation-report-july-september-2026",
-      "publishedAt": "2026-12-10T17:03:09.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026",
       "titleFr": null,
       "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november",
@@ -475,7 +495,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "NewsData.io",
       "state": "updated",
-      "message": "0 publications récentes trouvées."
+      "message": "1 publication récente trouvée."
     }
   ]
 };
