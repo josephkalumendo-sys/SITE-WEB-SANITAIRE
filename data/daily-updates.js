@@ -1,6 +1,137 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-21T11:39:08.5679345+00:00",
+  "updatedAt": "2026-12-22T11:15:16.6847334+00:00",
   "items": [
+    {
+      "title": "DR Congo: Ituri: More than 5,000 civilians protected by MONUSCO peacekeepers following armed attacks in Djugu",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/ituri-more-5000-civilians-protected-monusco-peacekeepers-following-armed-attacks-djugu",
+      "publishedAt": "2026-12-22T09:09:02.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Kinshasa"
+      ]
+    },
+    {
+      "title": "DR Congo: Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/beyond-frontlines-how-furaha-building-trust-and-protecting-lives-fight-against-ebola",
+      "publishedAt": "2026-12-22T08:55:26.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri"
+      ]
+    },
+    {
+      "title": "DR Congo: Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/africa-cdc-and-who-high-level-joint-mission-supports-drc-government-strengthening-ebola-response-coordination-and-scaling-village-centered-response",
+      "publishedAt": "2026-12-22T08:48:38.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Kinshasa"
+      ]
+    },
+    {
+      "title": "Rwanda BVD Readiness 2026 - DREF Final Report (MDRRW027)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/rwanda/rwanda-bvd-readiness-2026-dref-final-report-mdrrw027",
+      "publishedAt": "2026-12-22T01:48:15.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "DR Congo Launches Ebola Vaccine Trial as W.H.O. Chief Ends Visit",
+      "titleFr": null,
+      "url": "https://www.breitbart.com/national-security/2026/12/21/dr-congo-launches-ebola-vaccine-trial-as-w-h-o-chief-warns-armed-conflict-hurting-response/",
+      "publishedAt": "2026-12-21T19:11:53.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Breitbart News Network",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Nord-Kivu"
+      ]
+    },
+    {
+      "title": "World: ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/world/icrc-and-africa-cdc-highlight-widening-gap-between-law-and-reality-healthcare-conflict",
+      "publishedAt": "2026-12-21T13:54:00.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "WHO chief warns DR Congo armed violence makes Ebola fight 'nearly impossible'",
+      "titleFr": null,
+      "url": "https://www.africanews.com/2026/12/21/who-chief-warns-dr-congo-armed-violence-makes-ebola-fight-nearly-impossible/",
+      "publishedAt": "2026-12-21T10:38:45.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Africanews",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Nord-Kivu"
+      ]
+    },
+    {
+      "title": "WHO inaugurates Ebola vaccination site in eastern DR Congo",
+      "titleFr": null,
+      "url": "https://www.nation.com.pk/21-Dec-2026/inaugurates-ebola-vaccination-site-eastern-dr-congo",
+      "publishedAt": "2026-12-21T05:45:20.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The Nation",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri"
+      ]
+    },
+    {
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "titleFr": null,
+      "url": "https://www.manilatimes.net/2026/12/21/world/un-news/we-need-peace-to-stop-ebola-who-chief-warns-of-violence-in-dr-congo/2495079",
+      "publishedAt": "2026-12-21T03:38:00.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The Manila Times",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "WHO chief concludes DR Congo visit with urgent appeal for peace to stop Ebola",
       "titleFr": null,
@@ -16,22 +147,6 @@ window.RDC_DAILY_UPDATES = {
         "Haut-Uele",
         "Ituri",
         "Kinshasa",
-        "Nord-Kivu"
-      ]
-    },
-    {
-      "title": "WHO chief visits Ebola-stricken area in DR Congo",
-      "titleFr": null,
-      "url": "https://news.rthk.hk/rthk/en/component/k2/1882270-20261221.htm",
-      "publishedAt": "2026-12-20T23:35:52.0000000+00:00",
-      "source": "NewsData.io",
-      "publisher": "香港電台新聞網 - Rthk",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
         "Nord-Kivu"
       ]
     },
@@ -71,32 +186,6 @@ window.RDC_DAILY_UPDATES = {
       "category": "media",
       "language": "en",
       "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "IMF Approves $755M For DR Congo Amid Ebola Outbreak - Arise News",
-      "titleFr": null,
-      "url": "https://www.europesays.com/3453874/",
-      "publishedAt": "2026-12-19T09:59:05.0000000+00:00",
-      "source": "GNews",
-      "publisher": "EUROPE SAYS",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
-      "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/",
-      "publishedAt": "2026-12-19T09:49:33.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Africanews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
       "epidemicRelated": true,
       "provinces": []
     },
@@ -163,19 +252,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "W.H.O. Chief Tedros Returns to DR Congo as Locals Firebomb Ebola Center",
-      "titleFr": null,
-      "url": "https://www.breitbart.com/africa/2026/12/18/w-h-o-chief-tedros-returns-to-dr-congo-as-locals-firebomb-ebola-treatment-center/",
-      "publishedAt": "2026-12-18T14:44:12.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Breitbart News Network",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "World: Attacks on Health Care Bi-Monthly News Brief, 16 - 30 November 2026",
       "titleFr": null,
       "url": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-16-30-november-2026",
@@ -205,19 +281,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "Six in Ten Ebola Deaths in DR Congo Have Occurred Outside Treatment Centres, WHO Says",
-      "titleFr": null,
-      "url": "https://www.devdiscourse.com/article/health/4022801-six-in-ten-ebola-deaths-in-dr-congo-have-occurred-outside-treatment-centres-who-says",
-      "publishedAt": "2026-12-18T07:11:16.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Devdiscourse",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "Burundi: Humanitarian Action for Children 2027 - Protecting children amid overlapping crises in the Great Lakes",
       "titleFr": null,
       "url": "https://reliefweb.int/report/burundi/humanitarian-action-children-2027-protecting-children-amid-overlapping-crises-great-lakes",
@@ -238,19 +301,6 @@ window.RDC_DAILY_UPDATES = {
       "source": "ReliefWeb",
       "publisher": "ReliefWeb",
       "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "WHO head travels to DR Congo to help fight against Ebola",
-      "titleFr": null,
-      "url": "https://morningstaronline.co.uk/article/who-head-travels-dr-congo-help-fight-against-ebola",
-      "publishedAt": "2026-12-18T00:00:00.0000000+00:00",
-      "source": "GNews",
-      "publisher": "The Morning Star",
-      "category": "media",
       "language": "en",
       "rdcRelated": true,
       "epidemicRelated": true,
@@ -381,71 +431,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "Sudan: IRC 2027 Emergency Watchlist: Forever wars, fewer limits",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/sudan/irc-2027-emergency-watchlist-forever-wars-fewer-limits",
-      "publishedAt": "2026-12-15T05:33:29.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "World: KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/world/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children-across-africa-and-asia",
-      "publishedAt": "2026-12-14T13:03:07.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "DR Congo: Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 30 (30 November - 6 December 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-30-30-november-6-december-2026",
-      "publishedAt": "2026-12-11T17:03:22.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "World: UNFPA’s Global Humanitarian Appeal 2027: Humanitarian Action Overview",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/world/unfpas-global-humanitarian-appeal-2027-humanitarian-action-overview",
-      "publishedAt": "2026-12-11T15:25:27.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "DR Congo: Gavi Board restores support for critical vaccine programmes, deepens investment in health",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health",
-      "publishedAt": "2026-12-11T14:33:07.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026",
       "titleFr": null,
       "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-virus-disease-outbreak-drc-kenya-nigeria-weekly-external-situation-report-29-data-29-november",
@@ -495,7 +480,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "NewsData.io",
       "state": "updated",
-      "message": "1 publication récente trouvée."
+      "message": "0 publications récentes trouvées."
     }
   ]
 };
