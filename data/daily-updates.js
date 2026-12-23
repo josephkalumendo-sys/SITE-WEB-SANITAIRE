@@ -1,6 +1,19 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-22T11:15:16.6847334+00:00",
+  "updatedAt": "2026-12-23T11:18:43.2373096+00:00",
   "items": [
+    {
+      "title": "Kenya completes 42 days with no new Ebola cases",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/kenya/kenya-completes-42-days-no-new-ebola-cases",
+      "publishedAt": "2026-12-23T09:47:01.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "DR Congo: Ituri: More than 5,000 civilians protected by MONUSCO peacekeepers following armed attacks in Djugu",
       "titleFr": null,
@@ -49,6 +62,21 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
+      "title": "WHO Chief Calls for Peace as Violence Fuels Ebola Outbreak in Eastern DR Congo",
+      "titleFr": null,
+      "url": "https://www.devdiscourse.com/article/health/4024342-who-chief-calls-for-peace-as-violence-fuels-ebola-outbreak-in-eastern-dr-congo",
+      "publishedAt": "2026-12-22T06:39:58.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Devdiscourse",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri"
+      ]
+    },
+    {
       "title": "Rwanda BVD Readiness 2026 - DREF Final Report (MDRRW027)",
       "titleFr": null,
       "url": "https://reliefweb.int/report/rwanda/rwanda-bvd-readiness-2026-dref-final-report-mdrrw027",
@@ -64,7 +92,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "title": "DR Congo Launches Ebola Vaccine Trial as W.H.O. Chief Ends Visit",
       "titleFr": null,
-      "url": "https://www.breitbart.com/national-security/2026/12/21/dr-congo-launches-ebola-vaccine-trial-as-w-h-o-chief-warns-armed-conflict-hurting-response/",
+      "url": "https://www.breitbart.com/africa/2026/12/21/dr-congo-launches-ebola-vaccine-trial-as-w-h-o-chief-warns-armed-conflict-hurting-response/",
       "publishedAt": "2026-12-21T19:11:53.0000000+00:00",
       "source": "GNews",
       "publisher": "Breitbart News Network",
@@ -398,23 +426,6 @@ window.RDC_DAILY_UPDATES = {
         "Ituri",
         "Nord-Kivu",
         "Tshopo"
-      ]
-    },
-    {
-      "title": "Nigeria: West and Central Africa: Latest Events at a glance (8–14 December 2026)",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/nigeria/west-and-central-africa-latest-events-glance-8-14-december-2026",
-      "publishedAt": "2026-12-15T14:12:07.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu",
-        "Sud-Kivu"
       ]
     },
     {
