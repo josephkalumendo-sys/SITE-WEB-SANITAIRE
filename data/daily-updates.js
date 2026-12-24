@@ -1,6 +1,75 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-23T11:18:43.2373096+00:00",
+  "updatedAt": "2026-12-24T11:17:55.1306379+00:00",
   "items": [
+    {
+      "title": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/kenya/kenya-ends-ebola-outbreak-africa-cdc-commends-response",
+      "publishedAt": "2026-12-24T09:09:12.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "DR Congo: Ituri: In Mambasa, MONUSCO trains around thirty journalists to combat disinformation",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/ituri-mambasa-monusco-trains-around-thirty-journalists-combat-disinformation",
+      "publishedAt": "2026-12-24T02:36:37.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri"
+      ]
+    },
+    {
+      "title": "DR Congo: DRC: Violence in South Kivu forces patients and healthcare workers to flee and jeopardises access to care for thousands",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/democratic-republic-congo/drc-violence-south-kivu-forces-patients-and-healthcare-workers-flee-and-jeopardises-access-care-thousands",
+      "publishedAt": "2026-12-24T02:10:59.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "unknown",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Sud-Kivu"
+      ]
+    },
+    {
+      "title": "Kenya declares end of Ebola outbreak after 42-day countdown",
+      "titleFr": null,
+      "url": "https://www.devdiscourse.com/article/international/4025149-kenya-declares-end-of-ebola-outbreak-after-42-day-countdown",
+      "publishedAt": "2026-12-23T13:16:28.0000000+00:00",
+      "source": "GNews",
+      "publisher": "Devdiscourse",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
+    {
+      "title": "Kenya declares end of Ebola outbreak after 42",
+      "titleFr": null,
+      "url": "https://www.tribuneindia.com/news/world/kenya-declares-end-of-ebola-outbreak-after-42-day-countdown/",
+      "publishedAt": "2026-12-23T13:02:14.0000000+00:00",
+      "source": "GNews",
+      "publisher": "The Tribune",
+      "category": "media",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "Kenya completes 42 days with no new Ebola cases",
       "titleFr": null,
@@ -192,32 +261,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "IMF Provides $755 Million in Funding to DR Congo Amid Major Ebola Outbreak",
-      "titleFr": null,
-      "url": "https://www.europesays.com/3455935/",
-      "publishedAt": "2026-12-20T08:00:08.0000000+00:00",
-      "source": "GNews",
-      "publisher": "EUROPE SAYS",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "WHO chief seeks truce as Ebola outbreak worsens",
-      "titleFr": null,
-      "url": "https://www.perthnow.com.au/lifestyle/health-fitness/who-chief-seeks-truce-as-ebola-outbreak-worsens-c-23322072",
-      "publishedAt": "2026-12-19T13:33:33.0000000+00:00",
-      "source": "GNews",
-      "publisher": "PerthNow",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
       "title": "Disease Outbreak News: Mpox clade Ia, Germany (18 December 2026)",
       "titleFr": null,
       "url": "https://reliefweb.int/report/germany/disease-outbreak-news-mpox-clade-ia-germany-18-december-2026",
@@ -351,67 +394,6 @@ window.RDC_DAILY_UPDATES = {
       ]
     },
     {
-      "title": "DR Congo: DRC: As fastest-growing Ebola outbreak on record spreads, nearly 45% of IRC-surveyed households delay or avoid care out of fear",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/drc-fastest-growing-ebola-outbreak-record-spreads-nearly-45-irc-surveyed-households-delay-or-avoid-care-out-fear",
-      "publishedAt": "2026-12-17T07:33:06.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu",
-        "Sud-Kivu",
-        "Tanganyika"
-      ]
-    },
-    {
-      "title": "Angola: Humanitarian Action for Children 2027 - Eastern and Southern Africa Region",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/angola/humanitarian-action-children-2027-eastern-and-southern-africa-region",
-      "publishedAt": "2026-12-17T04:35:39.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "unknown",
-      "rdcRelated": false,
-      "epidemicRelated": true,
-      "provinces": []
-    },
-    {
-      "title": "DR Congo: From Community Voice to Operational Action: How community feedback uncovered a hidden driver of mistrust in the Ebola response in Ituri, DRC",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/community-voice-operational-action-how-community-feedback-uncovered-hidden-driver-mistrust-ebola-response-ituri-drc",
-      "publishedAt": "2026-12-17T02:17:47.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri"
-      ]
-    },
-    {
-      "title": "DR Congo: Fleeing violence, facing Ebola: The double threat facing displaced people in Ituri | NRC",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/fleeing-violence-facing-ebola-double-threat-facing-displaced-people-ituri-nrc",
-      "publishedAt": "2026-12-16T16:03:08.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri"
-      ]
-    },
-    {
       "title": "Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 30, Data as of 6 December 2026",
       "titleFr": null,
       "url": "https://www.afro.who.int/countries/nigeria/publication/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
@@ -481,7 +463,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "ReliefWeb",
       "state": "updated",
-      "message": "20 publications récentes trouvées."
+      "message": "19 publications récentes trouvées."
     },
     {
       "name": "GNews",
