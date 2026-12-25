@@ -1,6 +1,23 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-24T11:17:55.1306379+00:00",
+  "updatedAt": "2026-12-25T11:25:29.3589684+00:00",
   "items": [
+    {
+      "title": "WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - /06/31",
+      "titleFr": null,
+      "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/publication/who-afro-situation-report-ebola-virus-disease-outbreak-drc-kenya-nigeria-06-31",
+      "publishedAt": "2026-12-24T22:33:50.0000000+00:00",
+      "source": "OMS Afrique",
+      "publisher": "OMS Afrique",
+      "category": "official",
+      "language": "en",
+      "rdcRelated": true,
+      "epidemicRelated": true,
+      "provinces": [
+        "Ituri",
+        "Nord-Kivu",
+        "Tshopo"
+      ]
+    },
     {
       "title": "Kenya Ends Ebola Outbreak as Africa CDC Commends Response",
       "titleFr": null,
@@ -458,7 +475,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "OMS Afrique",
       "state": "updated",
-      "message": "4 publications récentes trouvées."
+      "message": "5 publications récentes trouvées."
     },
     {
       "name": "ReliefWeb",
