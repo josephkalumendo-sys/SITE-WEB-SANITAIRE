@@ -1,6 +1,19 @@
 window.RDC_DAILY_UPDATES = {
-  "updatedAt": "2026-12-25T11:25:29.3589684+00:00",
+  "updatedAt": "2026-12-26T10:53:28.3795737+00:00",
   "items": [
+    {
+      "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
+      "titleFr": null,
+      "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
+      "publishedAt": "2026-12-25T13:35:03.0000000+00:00",
+      "source": "ReliefWeb",
+      "publisher": "ReliefWeb",
+      "category": "humanitarian",
+      "language": "en",
+      "rdcRelated": false,
+      "epidemicRelated": true,
+      "provinces": []
+    },
     {
       "title": "WHO AFRO - Situation Report - Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - /06/31",
       "titleFr": null,
@@ -178,7 +191,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "title": "DR Congo Launches Ebola Vaccine Trial as W.H.O. Chief Ends Visit",
       "titleFr": null,
-      "url": "https://www.breitbart.com/africa/2026/12/21/dr-congo-launches-ebola-vaccine-trial-as-w-h-o-chief-warns-armed-conflict-hurting-response/",
+      "url": "https://www.breitbart.com/national-security/2026/12/21/dr-congo-launches-ebola-vaccine-trial-as-w-h-o-chief-warns-armed-conflict-hurting-response/",
       "publishedAt": "2026-12-21T19:11:53.0000000+00:00",
       "source": "GNews",
       "publisher": "Breitbart News Network",
@@ -263,19 +276,6 @@ window.RDC_DAILY_UPDATES = {
         "Kinshasa",
         "Nord-Kivu"
       ]
-    },
-    {
-      "title": "Ebola treatment centres in DR Congo face increasing violence, workers warn",
-      "titleFr": null,
-      "url": "https://www.africanews.com/2026/12/21/ebola-treatment-centres-in-dr-congo-face-increasing-violence-workers-warn/",
-      "publishedAt": "2026-12-20T15:22:58.0000000+00:00",
-      "source": "GNews",
-      "publisher": "Africanews",
-      "category": "media",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": []
     },
     {
       "title": "Disease Outbreak News: Mpox clade Ia, Germany (18 December 2026)",
@@ -395,22 +395,6 @@ window.RDC_DAILY_UPDATES = {
       "provinces": []
     },
     {
-      "title": "Insecurity hampers Democratic Republic of the Congo’s Ebola response",
-      "titleFr": null,
-      "url": "https://reliefweb.int/report/democratic-republic-congo/insecurity-hampers-democratic-republic-congos-ebola-response",
-      "publishedAt": "2026-12-17T08:20:25.0000000+00:00",
-      "source": "ReliefWeb",
-      "publisher": "ReliefWeb",
-      "category": "humanitarian",
-      "language": "en",
-      "rdcRelated": true,
-      "epidemicRelated": true,
-      "provinces": [
-        "Ituri",
-        "Nord-Kivu"
-      ]
-    },
-    {
       "title": "Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 30, Data as of 6 December 2026",
       "titleFr": null,
       "url": "https://www.afro.who.int/countries/nigeria/publication/democratic-republic-congo-kenya-nigeria-weekly-external-situation-report-30-data-6-december-2026",
@@ -485,7 +469,7 @@ window.RDC_DAILY_UPDATES = {
     {
       "name": "GNews",
       "state": "updated",
-      "message": "10 publications récentes trouvées."
+      "message": "9 publications récentes trouvées."
     },
     {
       "name": "NewsData.io",
